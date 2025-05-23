@@ -1,6 +1,6 @@
 module github.com/kyle-hy/component
 
-go 1.24
+go 1.24.3
 
 require (
 	github.com/beevik/ntp v1.4.3
@@ -14,7 +14,8 @@ require (
 	github.com/go-openapi/loads v0.22.0
 	github.com/go-openapi/spec v0.21.0
 	github.com/golang-jwt/jwt/v4 v4.5.2
-	github.com/kyle-hy/common v1.0.1
+	github.com/huichen/sego v0.0.0-20210824061530-c87651ea5c76
+	github.com/kyle-hy/common v1.0.2
 	github.com/kyle-hy/zlog v1.0.1
 	github.com/minio/minio-go/v7 v7.0.92
 	github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646
@@ -28,6 +29,7 @@ require (
 
 require (
 	github.com/Microsoft/go-winio v0.4.14 // indirect
+	github.com/adamzy/cedar-go v0.0.0-20170805034717-80a9c64b256d // indirect
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.6.1 // indirect
 	github.com/bytedance/sonic v1.11.6 // indirect
@@ -126,7 +128,7 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/arch v0.8.0 // indirect
 	golang.org/x/crypto v0.38.0 // indirect
-	golang.org/x/exp v0.0.0-20230905200255-921286631fa9 // indirect
+	golang.org/x/exp v0.0.0-20231006140011-7918f672742d // indirect
 	golang.org/x/net v0.40.0 // indirect
 	golang.org/x/sys v0.33.0 // indirect
 	golang.org/x/text v0.25.0 // indirect
