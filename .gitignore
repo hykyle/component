@@ -1,0 +1,7 @@
+bin
+log
+conf
+.settings/
+.vscode
+.DS_Store
+go.sum
