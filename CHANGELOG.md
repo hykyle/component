@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.0.4](https://github.com/kyle-hy/component/compare/v1.0.3...v1.0.4) (2025-05-23)
+
+
+### Bug Fixes
+
+* merge component ([5611245](https://github.com/kyle-hy/component/commit/5611245ceb85b43b95419a30bed50b8a5e4243ae))
+
 ### [1.0.3](https://github.com/kyle-hy/component/compare/v1.0.2...v1.0.3) (2025-05-23)
 
 
