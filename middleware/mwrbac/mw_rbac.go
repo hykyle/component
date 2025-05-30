@@ -4,7 +4,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/kyle-hy/component/claims"
 	"github.com/kyle-hy/component/constant"
-	"github.com/kyle-hy/component/instance/casbin"
+	"github.com/kyle-hy/component/instance/casbininst"
 	"github.com/kyle-hy/component/resp"
 	"github.com/kyle-hy/zlog"
 	"go.uber.org/zap"
@@ -22,8 +22,8 @@ func RBACAuth() gin.HandlerFunc {
 			zap.Int64("tentantID", tid), zap.String("obj", obj), zap.String("act", act))
 
 		// 校验权限是否通过
-		dom := casbin.DomFunc(tid, claims.IsTOwner(c))
-		ok, err := casbin.Inst().Enforce(sub, dom, obj, act) // 域租户
+		dom := casbininst.DomFunc(tid, claims.IsTOwner(c))
+		ok, err := casbininst.Inst().Enforce(sub, dom, obj, act) // 域租户
 		if err != nil {
 			fields = append(fields, zap.Error(err))
 		}

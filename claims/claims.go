@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"github.com/gin-gonic/gin"
-	jwtinst "github.com/kyle-hy/component/instance/jwt"
+	"github.com/kyle-hy/component/instance/jwtinst"
 	"github.com/kyle-hy/component/jwt"
 )
 
