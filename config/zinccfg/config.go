@@ -18,4 +18,16 @@ type Config struct {
 
 func init() {
 	loader.MustLoadCfg(&C, "server.json")
+	if C.ZincCfg.Addr == "" {
+		C.ZincCfg.Addr = "http://localhost:4080"
+	}
+	if C.ZincCfg.User == "" {
+		C.ZincCfg.User = "admin"
+	}
+	if C.ZincCfg.Pswd == "" {
+		C.ZincCfg.Pswd = "Complexpass#123"
+	}
+	if C.ZincCfg.Analyzer == "" {
+		C.ZincCfg.Analyzer = zinc.GseSearch
+	}
 }
