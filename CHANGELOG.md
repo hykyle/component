@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.1.1](https://github.com/kyle-hy/component/compare/v1.1.0...v1.1.1) (2025-06-04)
+
+
+### Features
+
+* return match score ([c33bdd8](https://github.com/kyle-hy/component/commit/c33bdd8b0b5dfa1e5f5ee0868a5eeff0d9bcc6b7))
+* zinc api & config ([abea82a](https://github.com/kyle-hy/component/commit/abea82ab3eeb4bc3536b072c4ca9d5a8fe771f42))
+
 ## [1.1.0](https://github.com/kyle-hy/component/compare/v1.0.4...v1.1.0) (2025-05-30)
 
 ### [1.0.4](https://github.com/kyle-hy/component/compare/v1.0.3...v1.0.4) (2025-05-23)
