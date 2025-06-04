@@ -20,5 +20,5 @@ func NewSegm() *Segm {
 
 // LoadCfg 加载分词器字典配置文件
 func (s *Segm) LoadCfg(name string) {
-	s.Seg.LoadDictionary(loader.FirstExistConfDir(name))
+	s.Seg.LoadDictionary(loader.FindInConfDir(name))
 }

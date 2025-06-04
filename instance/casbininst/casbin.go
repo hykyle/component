@@ -21,7 +21,7 @@ func Inst() *casbin.Enforcer {
 		if err != nil {
 			panic(err.Error())
 		}
-		cfgFile := loader.FirstExistConfDir("rbac_model.conf")
+		cfgFile := loader.FindInConfDir("rbac_model.conf")
 		enforcer, err := casbin.NewEnforcer(cfgFile, a)
 		if err != nil {
 			panic(err.Error())
