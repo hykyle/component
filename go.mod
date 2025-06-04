@@ -15,7 +15,7 @@ require (
 	github.com/go-openapi/spec v0.21.0
 	github.com/golang-jwt/jwt/v4 v4.5.2
 	github.com/huichen/sego v0.0.0-20210824061530-c87651ea5c76
-	github.com/kyle-hy/common v1.0.2
+	github.com/kyle-hy/common v1.0.3
 	github.com/kyle-hy/zlog v1.0.1
 	github.com/minio/minio-go/v7 v7.0.92
 	github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646

@@ -65,7 +65,7 @@ func (c *Client) Context() context.Context {
 }
 
 // Match 模糊匹配查询
-func (c *Client) Match(doc map[string]string, indexes ...string) ([]map[string]any, error) {
+func (c *Client) Match(maxSize int32, doc map[string]string, indexes ...string) ([]map[string]any, error) {
 	index := c.defaultIndex
 	if len(indexes) > 0 {
 		index = indexes[0]
@@ -76,9 +76,6 @@ func (c *Client) Match(doc map[string]string, indexes ...string) ([]map[string]a
 	for key, value := range doc {
 		matchQuery := *client.NewMetaMatchQuery()
 		matchQuery.SetQuery(value)
-		if c.defaultAnalyzer != "" {
-			matchQuery.SetAnalyzer(c.defaultAnalyzer)
-		}
 		matches := map[string]client.MetaMatchQuery{key: matchQuery}
 		subQuery := *client.NewMetaQuery()
 		subQuery.SetMatch(matches)
@@ -94,6 +91,7 @@ func (c *Client) Match(doc map[string]string, indexes ...string) ([]map[string]a
 	// 设置最终查询
 	query := *client.NewMetaZincQuery() // V1ZincQuery | Query
 	query.SetQuery(queryQuery)
+	query.SetSize(maxSize)
 
 	// 执行搜索
 	resp, r, err := c.API.Search.Search(c.Context(), index).Query(query).Execute()
@@ -102,9 +100,17 @@ func (c *Client) Match(doc map[string]string, indexes ...string) ([]map[string]a
 		return nil, err
 	}
 
+	// 按分值排序
+	hits := resp.GetHits().Hits
+	// sort.Slice(hits, func(i, j int) bool {
+	// 	return hits[i].GetScore() > hits[j].GetScore()
+	// })
+
 	// 提取结果
 	var results []map[string]any
-	for _, hit := range resp.Hits.Hits {
+	for _, hit := range hits {
+		source := hit.GetSource()
+		source["_score"] = hit.GetScore()
 		results = append(results, hit.GetSource())
 	}
 	return results, nil

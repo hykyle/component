@@ -3,9 +3,8 @@ package mwlicense
 import (
 	"strconv"
 
-	"github.com/kyle-hy/common/utils"
-
 	"github.com/gin-gonic/gin"
+	"github.com/kyle-hy/common/utils"
 	"github.com/kyle-hy/component/claims"
 	"github.com/kyle-hy/component/constant"
 	"github.com/kyle-hy/component/resp"
