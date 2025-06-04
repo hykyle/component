@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.1.2](https://github.com/kyle-hy/component/compare/v1.1.1...v1.1.2) (2025-06-04)
+
+
+### Bug Fixes
+
+* drop unused docker ([dd97ceb](https://github.com/kyle-hy/component/commit/dd97cebc5d1540695bffc34950fc26e3b617e63c))
+
 ### [1.1.1](https://github.com/kyle-hy/component/compare/v1.1.0...v1.1.1) (2025-06-04)
 
 
