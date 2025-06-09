@@ -50,8 +50,9 @@ func NewZincHelper(conf *Config) *Client {
 	}
 
 	return &Client{
-		defaultIndex: conf.Index,
-		API:          client.NewAPIClient(cfg),
+		defaultIndex:    conf.Index,
+		defaultAnalyzer: conf.Analyzer,
+		API:             client.NewAPIClient(cfg),
 		auth: client.BasicAuth{
 			UserName: conf.User,
 			Password: conf.Pswd,
@@ -208,7 +209,6 @@ func (c *Client) Create(shardNum int32, indexName ...string) error {
 	setting := client.NewMetaIndexSettings()
 	setting.SetAnalysis(*analysis)
 	index.SetSettings(*setting)
-
 	_, _, err := c.API.Index.Create(c.Context()).Data(index).Execute()
 	if err != nil {
 		return err
