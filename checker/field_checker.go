@@ -1,6 +1,7 @@
 package checker
 
 import (
+	"fmt"
 	"os"
 	"reflect"
 	"strings"
@@ -16,31 +17,30 @@ func Bind[T any](ck *FieldChecker, dst *T, src *T) {
 	}
 
 	if ck.dev {
-		// 通过target指针地址，自动查找对应的字段名
-		ptr := uintptr(unsafe.Pointer(src))
-		fieldName, ok := ck.ptrToField[ptr]
-		if !ok {
-			panic("Bind: 源变量不是被检查的结构体字段")
-		}
-		ck.fieldMark[fieldName] = true
+		markField(ck, src)
 	}
 }
 
-// Ignore 泛型：自动推导源字段名，杜绝拼写错误 ✅
+// Ignore 自动推导源字段名，杜绝拼写错误
 func Ignore[T any](ck *FieldChecker, src *T) {
 	if ck.dev {
-		ptr := uintptr(unsafe.Pointer(src))
-		fieldName, ok := ck.ptrToField[ptr]
-		if !ok {
-			panic("Ignore: 源变量不是被检查的结构体字段")
-		}
-		ck.fieldMark[fieldName] = true
+		markField(ck, src)
 	}
 }
 
 // Validate 检查未处理的字段
 func Validate(ck *FieldChecker) []string {
 	return ck.Validate()
+}
+
+// markField 据源字段指针，标记字段已处理
+func markField[T any](ck *FieldChecker, src *T) {
+	ptr := uintptr(unsafe.Pointer(src))
+	fieldName, ok := ck.ptrToField[ptr]
+	if !ok {
+		panic(fmt.Sprintf("源变量不是被检查的结构体字段: %v", src))
+	}
+	ck.fieldMark[fieldName] = true
 }
 
 // FieldChecker 结构体字段检测器，确保所有字段都被处理或显式忽略
