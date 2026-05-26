@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.1.8](https://github.com/kyle-hy/component/compare/v1.1.7...v1.1.8) (2026-05-26)
+
+
+### Bug Fixes
+
+* 修复错误提升 ([baa3516](https://github.com/kyle-hy/component/commit/baa3516f91077575ee61d4ad7bc15021b0ee1c43))
+
 ### [1.1.7](https://github.com/kyle-hy/component/compare/v1.1.6...v1.1.7) (2026-05-26)
 
 ### [1.1.6](https://github.com/kyle-hy/component/compare/v1.1.5...v1.1.6) (2026-05-26)
