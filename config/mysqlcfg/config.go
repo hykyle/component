@@ -3,9 +3,9 @@ package mysqlcfg
 import (
 	"fmt"
 
-	"github.com/kyle-hy/common/loader"
+	"github.com/hykyle/common/loader"
 
-	"github.com/kyle-hy/component/dao"
+	"github.com/hykyle/component/dao"
 )
 
 // 全局的配置

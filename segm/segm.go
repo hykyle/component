@@ -2,7 +2,7 @@ package segm
 
 import (
 	"github.com/huichen/sego"
-	"github.com/kyle-hy/common/loader"
+	"github.com/hykyle/common/loader"
 )
 
 // Segm 地市词典

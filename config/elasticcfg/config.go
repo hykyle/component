@@ -1,9 +1,9 @@
 package elasticcfg
 
 import (
-	"github.com/kyle-hy/common/loader"
+	"github.com/hykyle/common/loader"
 
-	es "github.com/kyle-hy/component/elastic"
+	es "github.com/hykyle/component/elastic"
 )
 
 // 全局的配置

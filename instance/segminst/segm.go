@@ -4,7 +4,7 @@ import (
 	"sync"
 
 	"github.com/huichen/sego"
-	"github.com/kyle-hy/component/segm"
+	"github.com/hykyle/component/segm"
 )
 
 var segInst *segm.Segm // 模块唯一全局变量

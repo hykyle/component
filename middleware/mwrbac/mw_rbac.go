@@ -2,11 +2,11 @@ package mwrbac
 
 import (
 	"github.com/gin-gonic/gin"
-	"github.com/kyle-hy/component/claims"
-	"github.com/kyle-hy/component/constant"
-	"github.com/kyle-hy/component/instance/casbininst"
-	"github.com/kyle-hy/component/resp"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/component/claims"
+	"github.com/hykyle/component/constant"
+	"github.com/hykyle/component/instance/casbininst"
+	"github.com/hykyle/component/resp"
+	"github.com/hykyle/zlog"
 	"go.uber.org/zap"
 )
 

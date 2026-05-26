@@ -3,8 +3,8 @@ package yoloinst
 import (
 	"sync"
 
-	"github.com/kyle-hy/component/config/yolocfg"
-	yoloComp "github.com/kyle-hy/component/yoloonnx"
+	"github.com/hykyle/component/config/yolocfg"
+	yoloComp "github.com/hykyle/component/yoloonnx"
 )
 
 // 模块唯一全局变量

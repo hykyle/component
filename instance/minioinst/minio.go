@@ -3,8 +3,8 @@ package minioinst
 import (
 	"sync"
 
-	"github.com/kyle-hy/component/config/miniocfg"
-	minioComp "github.com/kyle-hy/component/minio"
+	"github.com/hykyle/component/config/miniocfg"
+	minioComp "github.com/hykyle/component/minio"
 	"github.com/minio/minio-go/v7"
 )
 

@@ -1,10 +1,10 @@
 package jwtcfg
 
 import (
-	"github.com/kyle-hy/common/loader"
-	"github.com/kyle-hy/common/utils"
+	"github.com/hykyle/common/loader"
+	"github.com/hykyle/common/utils"
 
-	"github.com/kyle-hy/component/jwt"
+	"github.com/hykyle/component/jwt"
 )
 
 // 全局的配置

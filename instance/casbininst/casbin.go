@@ -3,8 +3,8 @@ package casbininst
 import (
 	"sync"
 
-	"github.com/kyle-hy/common/loader"
-	"github.com/kyle-hy/component/instance/mysqlinst"
+	"github.com/hykyle/common/loader"
+	"github.com/hykyle/component/instance/mysqlinst"
 
 	"github.com/casbin/casbin/v2"
 	adapter "github.com/casbin/gorm-adapter/v3"

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/kyle-hy/component/logger/gormlog"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/component/logger/gormlog"
+	"github.com/hykyle/zlog"
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"
 )

@@ -3,8 +3,8 @@ package zincinst
 import (
 	"sync"
 
-	"github.com/kyle-hy/component/config/zinccfg"
-	"github.com/kyle-hy/component/zinc"
+	"github.com/hykyle/component/config/zinccfg"
+	"github.com/hykyle/component/zinc"
 )
 
 // 模块唯一全局变量

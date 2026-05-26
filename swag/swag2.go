@@ -6,7 +6,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/go-openapi/loads"
 	"github.com/go-openapi/spec"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/zlog"
 )
 
 // CheckSwag2URL 检查swag2.0 url与gin路由是否对应，返回对不上的swag路由

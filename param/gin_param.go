@@ -4,7 +4,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/kyle-hy/common/utils"
+	"github.com/hykyle/common/utils"
 
 	"github.com/gin-gonic/gin"
 )

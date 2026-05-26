@@ -4,7 +4,7 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	"github.com/kyle-hy/component/config/corscfg"
+	"github.com/hykyle/component/config/corscfg"
 )
 
 // CORS 解决跨域问题

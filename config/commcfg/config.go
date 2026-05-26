@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/kyle-hy/common/loader"
+	"github.com/hykyle/common/loader"
 )
 
 // C 全局的默认配置

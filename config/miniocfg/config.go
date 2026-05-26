@@ -3,8 +3,8 @@ package miniocfg
 import (
 	"fmt"
 
-	"github.com/kyle-hy/common/loader"
-	"github.com/kyle-hy/component/minio"
+	"github.com/hykyle/common/loader"
+	"github.com/hykyle/component/minio"
 )
 
 // 全局的配置

@@ -1,7 +1,7 @@
 package servercfg
 
 import (
-	"github.com/kyle-hy/common/loader"
+	"github.com/hykyle/common/loader"
 )
 
 // 全局的配置

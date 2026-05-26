@@ -11,7 +11,7 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/zlog"
 	ort "github.com/yalue/onnxruntime_go"
 	"gocv.io/x/gocv"
 )

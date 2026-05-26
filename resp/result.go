@@ -3,7 +3,7 @@ package resp
 
 import (
 	"github.com/gin-gonic/gin"
-	"github.com/kyle-hy/component/constant"
+	"github.com/hykyle/component/constant"
 )
 
 // Result api返回数据的统一格式

@@ -3,8 +3,8 @@ package mysqlinst
 import (
 	"sync"
 
-	"github.com/kyle-hy/component/config/mysqlcfg"
-	"github.com/kyle-hy/component/dao"
+	"github.com/hykyle/component/config/mysqlcfg"
+	"github.com/hykyle/component/dao"
 	"gorm.io/gorm"
 )
 

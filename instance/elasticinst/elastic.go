@@ -4,8 +4,8 @@ import (
 	"sync"
 
 	"github.com/elastic/go-elasticsearch/v8"
-	"github.com/kyle-hy/component/config/elasticcfg"
-	escom "github.com/kyle-hy/component/elastic"
+	"github.com/hykyle/component/config/elasticcfg"
+	escom "github.com/hykyle/component/elastic"
 )
 
 // 模块唯一全局变量

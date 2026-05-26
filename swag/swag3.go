@@ -5,7 +5,7 @@ import (
 
 	oas3 "github.com/getkin/kin-openapi/openapi3"
 	"github.com/gin-gonic/gin"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/zlog"
 )
 
 // CheckSwag3URL 检查swag3.0 url与gin路由是否对应，返回对不上的swag路由

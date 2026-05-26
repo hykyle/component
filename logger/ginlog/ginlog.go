@@ -8,10 +8,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kyle-hy/common/utils"
+	"github.com/hykyle/common/utils"
 
 	"github.com/gin-gonic/gin"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/zlog"
 	"go.uber.org/zap"
 )
 

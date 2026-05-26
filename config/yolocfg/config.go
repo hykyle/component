@@ -3,9 +3,9 @@ package yolocfg
 import (
 	"fmt"
 
-	"github.com/kyle-hy/common/loader"
+	"github.com/hykyle/common/loader"
 
-	yolo "github.com/kyle-hy/component/yoloonnx"
+	yolo "github.com/hykyle/component/yoloonnx"
 )
 
 // 全局的配置

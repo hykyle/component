@@ -4,7 +4,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/kyle-hy/common/utils"
+	"github.com/hykyle/common/utils"
 
 	"github.com/golang-jwt/jwt/v4"
 	"golang.org/x/sync/singleflight"

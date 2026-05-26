@@ -3,8 +3,8 @@ package jwtinst
 import (
 	"sync"
 
-	"github.com/kyle-hy/component/config/jwtcfg"
-	jwtcom "github.com/kyle-hy/component/jwt"
+	"github.com/hykyle/component/config/jwtcfg"
+	jwtcom "github.com/hykyle/component/jwt"
 )
 
 // 模块唯一全局变量

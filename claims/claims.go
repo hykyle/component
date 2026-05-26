@@ -4,8 +4,8 @@ import (
 	"fmt"
 
 	"github.com/gin-gonic/gin"
-	"github.com/kyle-hy/component/instance/jwtinst"
-	"github.com/kyle-hy/component/jwt"
+	"github.com/hykyle/component/instance/jwtinst"
+	"github.com/hykyle/component/jwt"
 )
 
 // GetClaims 获取jwt的声明

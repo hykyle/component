@@ -1,9 +1,9 @@
 package zinccfg
 
 import (
-	"github.com/kyle-hy/common/loader"
+	"github.com/hykyle/common/loader"
 
-	"github.com/kyle-hy/component/zinc"
+	"github.com/hykyle/component/zinc"
 )
 
 // 全局的配置
