@@ -38,7 +38,7 @@ func markField[T any](ck *FieldChecker, src *T) {
 	ptr := uintptr(unsafe.Pointer(src))
 	fieldName, ok := ck.ptrToField[ptr]
 	if !ok {
-		panic(fmt.Sprintf("源变量不是被检查的结构体字段: %v", src))
+		panic(fmt.Sprintf("源变量不是被检查的结构体字段: %v", *src))
 	}
 	ck.fieldMark[fieldName] = true
 }
