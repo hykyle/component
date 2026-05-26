@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.1.5](https://github.com/kyle-hy/component/compare/v1.1.4...v1.1.5) (2026-05-26)
+
+
+### Features
+
+* 数据转换检测器 ([0a3d037](https://github.com/kyle-hy/component/commit/0a3d0379ad2b3d71768179169edd2075c268af9c))
+
 ### [1.1.4](https://github.com/kyle-hy/component/compare/v1.1.3...v1.1.4) (2025-06-09)
 
 
