@@ -3,5 +3,6 @@ log
 conf
 .settings/
 .vscode
+.trunk
 .DS_Store
 go.sum

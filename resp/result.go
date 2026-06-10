@@ -8,10 +8,10 @@ import (
 
 // Result api返回数据的统一格式
 type Result struct {
-	Success bool        `json:"success" example:"true"` // 成功标识
-	Code    int         `json:"code" example:"200"`     // 错误码
-	Message string      `json:"msg" example:"ok"`       // 错误信息
-	Data    interface{} `json:"data"`                   // 数据内容
+	Success bool   `json:"success" example:"true"` // 成功标识
+	Code    int    `json:"code" example:"200"`     // 错误码
+	Message string `json:"msg" example:"ok"`       // 错误信息
+	Data    any    `json:"data"`                   // 数据内容
 }
 
 // ResultOK 成功返回
@@ -37,7 +37,7 @@ func ResultOKWithMsg(ctx *gin.Context, msg string) {
 }
 
 // ResultData 成功返回数据
-func ResultData(ctx *gin.Context, data interface{}) {
+func ResultData(ctx *gin.Context, data any) {
 	obj := Result{
 		Success: true,
 		Code:    CodeHTTPOK,
@@ -51,7 +51,7 @@ func ResultData(ctx *gin.Context, data interface{}) {
 }
 
 // ResultDataWithMsg 成功返回数据，附带错误信息
-func ResultDataWithMsg(ctx *gin.Context, msg string, data interface{}) {
+func ResultDataWithMsg(ctx *gin.Context, msg string, data any) {
 	obj := Result{
 		Success: true,
 		Code:    CodeHTTPOK,
@@ -65,12 +65,12 @@ func ResultDataWithMsg(ctx *gin.Context, msg string, data interface{}) {
 }
 
 // ResultList 成功返回数据列表(key和value的数据对列表)
-func ResultList(ctx *gin.Context, list ...interface{}) {
+func ResultList(ctx *gin.Context, list ...any) {
 	ResultListWithMsg(ctx, constant.CodeMsg(CodeHTTPOK), list...)
 }
 
 // ResultListWithMsg 成功返回数据列表(key和value的数据对列表)
-func ResultListWithMsg(ctx *gin.Context, msg string, list ...interface{}) {
+func ResultListWithMsg(ctx *gin.Context, msg string, list ...any) {
 	obj := Result{
 		Success: true,
 		Code:    CodeHTTPOK,

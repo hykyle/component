@@ -3,7 +3,7 @@ package ginlog
 import (
 	"bytes"
 	"io"
-	"io/ioutil"
+
 	"net/http"
 	"strings"
 	"time"
@@ -58,7 +58,7 @@ func GinLogger(writer io.Writer) gin.HandlerFunc {
 			}
 			zlog.Info("request", fields...)
 		}
-		c.Request.Body = ioutil.NopCloser(&buf)
+		c.Request.Body = io.NopCloser(&buf)
 
 		//  替换writer
 		blw := &bodyLogWriter{body: bytes.NewBufferString(""), ResponseWriter: c.Writer}

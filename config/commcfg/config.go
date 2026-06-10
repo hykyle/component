@@ -12,7 +12,7 @@ var C = Config{}
 
 // Config 跨模块通用的配置
 type Config struct {
-	Comm map[string]interface{} `json:"comm"`
+	Comm map[string]any `json:"comm"`
 }
 
 // Get 泛型函数，尝试将interface{}类型的数据转换为目标类型T

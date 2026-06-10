@@ -80,7 +80,7 @@ func (j *JWT) CreateToken(claims CustomClaims) (string, error) {
 
 // UpdateToken 根据旧token生成新token, 使用归并回源避免并发问题
 func (j *JWT) UpdateToken(oldToken string, claims CustomClaims) (string, error) {
-	v, err, _ := single.Do("JWT:"+oldToken, func() (interface{}, error) {
+	v, err, _ := single.Do("JWT:"+oldToken, func() (any, error) {
 		return j.CreateToken(claims)
 	})
 	return v.(string), err
@@ -88,7 +88,7 @@ func (j *JWT) UpdateToken(oldToken string, claims CustomClaims) (string, error) 
 
 // ParseToken 解析 token
 func (j *JWT) ParseToken(tokenString string) (*CustomClaims, error) {
-	token, err := jwt.ParseWithClaims(tokenString, &CustomClaims{}, func(token *jwt.Token) (i interface{}, e error) {
+	token, err := jwt.ParseWithClaims(tokenString, &CustomClaims{}, func(token *jwt.Token) (i any, e error) {
 		return []byte(j.cfg.Key), nil
 	})
 	if err != nil {

@@ -64,12 +64,12 @@ var defaultHanTable = map[int64]rune{
 
 func init() {
 	// add 0-9 to Parse map
-	for i := 0; i < 10; i++ {
+	for i := range 10 {
 		key := rune('0' + i)
 		numTable[key] = int64(i)
 	}
 
-	for i := 0; i < 26; i++ {
+	for i := range 26 {
 		// add a-z to Parse map
 		key := rune('a' + i)
 		numTable[key] = 10 + int64(i)
@@ -346,7 +346,7 @@ func reverse(han string) string {
 	hans := []rune(han)
 	length := len(hans)
 	times := length / 2
-	for i := 0; i < times; i++ {
+	for i := range times {
 		hans[i], hans[length-1-i] = hans[length-1-i], hans[i]
 	}
 

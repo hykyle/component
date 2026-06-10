@@ -47,7 +47,7 @@ func (l Logger) LogMode(level gormlogger.LogLevel) gormlogger.Interface {
 }
 
 // Info .
-func (l Logger) Info(ctx context.Context, str string, args ...interface{}) {
+func (l Logger) Info(ctx context.Context, str string, args ...any) {
 	if l.LogLevel < gormlogger.Info {
 		return
 	}
@@ -55,7 +55,7 @@ func (l Logger) Info(ctx context.Context, str string, args ...interface{}) {
 }
 
 // Warn .
-func (l Logger) Warn(ctx context.Context, str string, args ...interface{}) {
+func (l Logger) Warn(ctx context.Context, str string, args ...any) {
 	if l.LogLevel < gormlogger.Warn {
 		return
 	}
@@ -63,7 +63,7 @@ func (l Logger) Warn(ctx context.Context, str string, args ...interface{}) {
 }
 
 // Error .
-func (l Logger) Error(ctx context.Context, str string, args ...interface{}) {
+func (l Logger) Error(ctx context.Context, str string, args ...any) {
 	if l.LogLevel < gormlogger.Error {
 		return
 	}
